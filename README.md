@@ -1,5 +1,8 @@
 # SOC 3010 Operating Systems Term Project — Team 4
 
+**Team Number:** 4  
+**Team Leader:** Bekchonov Xurshidbek (U2410053)
+
 ## Build
 ```bash
 make clean && make
@@ -54,10 +57,10 @@ jobs sequentially; use `K=1` for the implemented execution behavior.
   machines/VMs. The cross-machine demonstration remains unverified.
 
 ## Team ownership
-| Component | Owner |
-|---|---|
-| Protocol and Client | G'ulomov Behzod |
-| Scheduler and Policy | Erkinov Odilbek |
-| Worker and Limits | Baxtiyorov Isfandiyor |
-| Durability and Recovery | Bekchonov Xurshidbek |
-| Operations and Report | Bekchonov Xurshidbek |
+| Component               | Owner                 |
+| ----------------------- | --------------------- |
+| Protocol and Client     | G'ulomov Behzod       |
+| Scheduler and Policy    | Erkinov Odilbek       |
+| Worker and Limits       | Baxtiyorov Isfandiyor |
+| Durability and Recovery | Bekchonov Xurshidbek  |
+| Operations and Report   | Bekchonov Xurshidbek  |
